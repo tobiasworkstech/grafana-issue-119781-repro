@@ -46,6 +46,8 @@ Grafana: <http://localhost:3005> · admin / admin
 3. On the right, under **Panel options**, click the **✨ Auto-generate** button next to **Title**.
 4. After ~10 seconds an error appears: *"Failed to generate content using LLM. Please try again or if the problem persists, contact your organization admin."*
 
+![Failed to generate content using LLM](docs/failed-to-generate-content-using-llm.png)
+
 ### Smoking-gun proof in DevTools
 
 1. Open DevTools → **Network** → filter **WS**.
