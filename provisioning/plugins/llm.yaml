@@ -1,0 +1,19 @@
+apiVersion: 1
+
+apps:
+  - type: grafana-llm-app
+    org_id: 1
+    disabled: false
+    jsonData:
+      provider: openai
+      openAI:
+        provider: openai
+        url: http://ollama:11434
+        apiPath: /v1
+      models:
+        default: base
+        mapping:
+          base: gpt-4.1-mini
+          large: gpt-4.1
+    secureJsonData:
+      openAIKey: $OPENAI_API_KEY
