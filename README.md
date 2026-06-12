@@ -4,6 +4,10 @@ Self-contained reproduction for [grafana/grafana#119781](https://github.com/graf
 
 The fix is proposed in [grafana/grafana#123233](https://github.com/grafana/grafana/pull/123233).
 
+## Status
+
+**Fix in review.** [grafana/grafana#123233](https://github.com/grafana/grafana/pull/123233) is open and active: a Grafana maintainer ([@sd2k](https://github.com/sd2k)) picked it up and requested a rebase, and the PR was rebased on `main` on **2026-06-12** with tests and typecheck passing. Awaiting final review/merge.
+
 This repo spins up a clean Grafana **13.0.1** (still contains the bug) with the official `grafana-llm-app` plugin and a local Ollama model, so no external LLM API key is needed.
 
 ## Root cause (short version)
